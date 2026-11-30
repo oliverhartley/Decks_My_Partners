@@ -1312,8 +1312,8 @@
   "aBJKf000009om0yOAA": {
     "notes": "",
     "attachments": [],
-    "client_technical_contact": "",
-    "updated_at": "2026-10-28T19:10:58.251804",
+    "client_technical_contact": "Alexandre Baldoini Covolo (alexandre.baldoini@nuvemshop.com.br)",
+    "updated_at": "2026-11-30T15:20:38.341232",
     "status_tecnico": "Não existe projeto associado, o cliente não tem planos de usar Vertex AI agora. Eles querem utilizar a franquia que ja existe das 1600 licenças contratadas de GE",
     "nao_existe": true
   },

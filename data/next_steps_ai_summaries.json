@@ -1120,8 +1120,8 @@
     "summary": "19/11: Projeto na Sprint 3 de 4, com entrega final prevista para a segunda semana de dezembro."
   },
   "aBJKf000009kIJsOAM": {
-    "history_hash": "7a7d6599aed22d0b3f643b09af77e7e7",
-    "summary": "14/09: Proposta enviada ao cliente, aguardando resposta para avançar com o projeto."
+    "history_hash": "e362a0acf9fd1234a3e79381a4fcf9f6",
+    "summary": "16/11: Proposta enviada; migração prevista para 25/11 com go-live em 15/12, dando continuidade ao cronograma estabelecido."
   },
   "aBJKf000009kLXiOAM": {
     "history_hash": "a0f9720f9ef4fc54ba3cbd06b44d033f",
@@ -1524,8 +1524,8 @@
     "summary": "[2026-10-20] [2026-10-20] Slip +30d (-> 2026-11-19): Cronograma reprogramado (+30d)."
   },
   "aBJKf000009onjSOAQ": {
-    "history_hash": "60e7c5c15aa1c08d3b11c33c24137d0f",
-    "summary": "22/10: Engajamento crítico do cliente e dificuldades do parceiro; DSR realizará follow-up para avaliar possível migração de parceiro."
+    "history_hash": "98b4b58113c16f63f23eb475f07b86a5",
+    "summary": "[2026-11-16] [2026-11-16] [fpilon] Retomada de cronograma com parceiro para Q4"
   },
   "aBJKf000009onuzOAA": {
     "history_hash": "534483c97404eeb3b2ffb7d164610939",
@@ -1696,8 +1696,8 @@
     "summary": "03/11: Aguardando aprovação interna para viabilizar o avanço do Commit."
   },
   "aBJKf000009on9UOAQ": {
-    "history_hash": "8de57518ad90288ed01994d808da35f1",
-    "summary": "04/11: Cliente avalia a Google Cloud Agent Platform; próximo passo é contatar Edson Figueira para suporte aos testes e alinhamento estratégico."
+    "history_hash": "bf4f0e6b61577cdddb263f01e8965342",
+    "summary": "16/11: Implementação alinhada ao Re-Commit Q4 com início previsto para 25/11, após apoio da equipe técnica nos testes do Google Cloud."
   },
   "aBJKf000009kMPzOAM": {
     "history_hash": "a0628442f32aeaf8401d6386ec8d0af9",
@@ -1750,5 +1750,17 @@
   "aBJHq0000004O79OAE": {
     "history_hash": "d19417e48f62813152bed6d04c722ce9",
     "summary": "13/11: O projeto encontra-se pendente de validação pelo PSF, aguardando esta etapa para prosseguir com as próximas ações."
+  },
+  "aBJKf000009kIK2OAM": {
+    "history_hash": "1c747fc69880026a8127059996ec174c",
+    "summary": "16/11: Cronograma de implementação Q4 revisado com o parceiro, com foco no início das próximas etapas de execução."
+  },
+  "aBJKf000009omBNOAY": {
+    "history_hash": "f7d8e74b2a9afb4b6f40184892f824b9",
+    "summary": "16/11: Cronograma de ativação de licenças atualizado para o Q4; a próxima etapa é o início da execução do plano."
+  },
+  "aBJKf000009kIJxOAM": {
+    "history_hash": "be8df22aeb1b22a4c8726a2b1ad8aa48",
+    "summary": "16/11: Cronograma de migração atualizado para o Q4, com foco no cumprimento das metas estabelecidas para o trimestre."
   }
 }

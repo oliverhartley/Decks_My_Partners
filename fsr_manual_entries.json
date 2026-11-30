@@ -1109,8 +1109,8 @@
     "deep_dive": true
   },
   "aBJKf000009om0yOAA": {
-    "client_tech_contact": "",
-    "updated_at": "2026-10-28T19:10:58.251804",
+    "client_tech_contact": "Alexandre Baldoini Covolo (alexandre.baldoini@nuvemshop.com.br)",
+    "updated_at": "2026-11-30T15:20:38.341232",
     "status_tecnico": "Não existe projeto associado, o cliente não tem planos de usar Vertex AI agora. Eles querem utilizar a franquia que ja existe das 1600 licenças contratadas de GE",
     "nao_existe": true
   },
@@ -3909,5 +3909,11 @@
   "aBJKf000009ebkFOAQ": {},
   "Gemini_Unimed Palmas": {},
   "aBJHq0000004O79OAE": {},
-  "1stWave_VideoAnalytics_FOGAS": {}
+  "1stWave_VideoAnalytics_FOGAS": {},
+  "aBJHq000000PLdiOAG": {},
+  "Expansão Alper": {},
+  "aBJHq000000PMGkOAO": {},
+  "[CVC] Gemini Enterprise": {},
+  "aBJHq000000PLa5OAG": {},
+  "Matriz de Ofertas_AI Tenda": {}
 }
