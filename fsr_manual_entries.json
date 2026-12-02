@@ -3849,12 +3849,12 @@
   "aBJKf000009onjSOAQ": {},
   "Mangum Tires (Reifen) - Infra Modernization": {},
   "aBJKf000009onuzOAA": {
-    "dat_hygine_needed": true,
-    "updated_at": "2026-10-28T19:10:58.251804"
+    "dat_hygine_needed": false,
+    "updated_at": "2026-12-02T08:18:09.277931"
   },
   "Innovaro - Infra Modernization": {
-    "dat_hygine_needed": true,
-    "updated_at": "2026-10-28T19:10:58.251804"
+    "dat_hygine_needed": false,
+    "updated_at": "2026-12-02T08:18:09.277931"
   },
   "aBJKf000009kLL3OAM": {},
   "Cloud SQL": {},
