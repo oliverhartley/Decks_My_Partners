@@ -15035,5 +15035,35 @@
     "partner_prod_date": "",
     "deep_dive": false,
     "ex_deep_dive": false
+  },
+  "aBJHq0000004POBOA2": {
+    "blocker": "",
+    "status_tecnico": "",
+    "next_steps": "",
+    "proposal_sent": false,
+    "technical_win": false,
+    "nao_existe": false,
+    "dat_hygine_needed": false,
+    "partner_tech_contact": "",
+    "client_tech_contact": "Luis Santiago (celso@qinetwork.com.br)",
+    "partner_impl_date": "",
+    "partner_prod_date": "",
+    "deep_dive": false,
+    "ex_deep_dive": false
+  },
+  "Fundação de Dados": {
+    "blocker": "",
+    "status_tecnico": "",
+    "next_steps": "",
+    "proposal_sent": false,
+    "technical_win": false,
+    "nao_existe": false,
+    "dat_hygine_needed": false,
+    "partner_tech_contact": "",
+    "client_tech_contact": "Luis Santiago (celso@qinetwork.com.br)",
+    "partner_impl_date": "",
+    "partner_prod_date": "",
+    "deep_dive": false,
+    "ex_deep_dive": false
   }
 }
