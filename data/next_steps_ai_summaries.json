@@ -1762,5 +1762,9 @@
   "aBJKf000009kIJxOAM": {
     "history_hash": "be8df22aeb1b22a4c8726a2b1ad8aa48",
     "summary": "16/11: Cronograma de migração atualizado para o Q4, com foco no cumprimento das metas estabelecidas para o trimestre."
+  },
+  "aBJHq000000PN4BOAW": {
+    "history_hash": "92cdf11606270f9983e7f9e2eccea269",
+    "summary": "04/12: Concessão PSF de $399.360 para o projeto MadeinWeb está aprovada, aguardando aprovação de FR para iniciar a implementação."
   }
 }
