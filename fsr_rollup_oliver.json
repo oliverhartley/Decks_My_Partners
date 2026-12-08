@@ -2,22 +2,22 @@
   "ssid": "1JbaDkmltkqu6aaAKRszEwVFRsJxUSCofCWUKtwcjAhs",
   "title": "FSR Management Dashboard - Oliver Hartley",
   "url": "https://docs.google.com/spreadsheets/d/1JbaDkmltkqu6aaAKRszEwVFRsJxUSCofCWUKtwcjAhs/edit",
-  "total_workloads": 202,
-  "total_arr": 36959851.32,
+  "total_workloads": 201,
+  "total_arr": 36727463.32,
   "partnered_count": 159,
-  "unpartnered_count": 43,
+  "unpartnered_count": 42,
   "followup_csv": "/usr/local/google/home/oliverhartley/jetski-workspace/fsr-wkld-decks/fsr_decks_data/rollup_oliver_followup.csv",
   "summary_csv": "/usr/local/google/home/oliverhartley/jetski-workspace/fsr-wkld-decks/fsr_decks_data/rollup_oliver_summary.csv",
   "matchmaker_csv": "/usr/local/google/home/oliverhartley/jetski-workspace/fsr-wkld-decks/fsr_decks_data/rollup_oliver_matchmaker.csv",
-  "followup_row_count": 207,
+  "followup_row_count": 206,
   "summary_row_count": 54,
-  "matchmaker_row_count": 47,
+  "matchmaker_row_count": 46,
   "true_prop_sents": [],
   "true_tech_wins": [],
   "true_nao_existes": [
     17,
-    28,
-    46,
+    27,
+    45,
     51,
     53,
     57,
@@ -29,14 +29,13 @@
     120,
     140,
     145,
-    148,
-    158
+    157
   ],
   "true_dat_hygines": [
     19,
-    36,
-    40,
-    46,
+    35,
+    39,
+    45,
     51,
     77,
     78,
@@ -48,7 +47,7 @@
     121,
     131,
     141,
-    150
+    149
   ],
   "true_deep_dives": [
     14,
@@ -65,10 +64,10 @@
     123,
     131,
     135,
+    148,
     149,
-    150,
-    174,
-    203
+    173,
+    202
   ],
   "true_ex_deep_dives": [
     19,
