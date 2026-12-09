@@ -52,7 +52,7 @@
     "summary": "13/08: Cliente em Recuperação Judicial; buscando viabilização via AWT, pendente aprovação das condições comerciais."
   },
   "aBJKf000009tbiWOAQ": {
-    "history_hash": "ca5b97ade755e4ee9431c42530ccfd75",
+    "history_hash": "67ecf3129db240216d7402d66581285f",
     "summary": "31/10: Contrato de billing assinado e implementação da GCP Foundation agendada para 03/11, seguida pela migração do ambiente de produção."
   },
   "aBJKf000009tIQQOA2": {
@@ -304,8 +304,8 @@
     "summary": "21/11: Projeto entregue com sucesso pela Santo Digital."
   },
   "aBJKf000009e5aDOAQ": {
-    "history_hash": "722409dcf875e35333fb49383ce3d67c",
-    "summary": "06/08: Reunião com diretores prevista para agosto para definir prioridades em IA e plataformas GE/Agent, aguardando alinhamento da estratégia."
+    "history_hash": "05041ca67de072bbc642e679eb9aee15",
+    "summary": "07/12: Datas de migração foram realinhadas ao fechamento da oportunidade em 02/04/2027, com foco na definição do escopo futuro em GCP."
   },
   "aBJKf000004ZEviOAG": {
     "history_hash": "7e314ed304d0fc4d8c87e900b2e14612",
@@ -564,8 +564,8 @@
     "summary": "27/08 Cliente com resistência técnica e uso de concorrente; parceiro buscará reunião de alinhamento em agosto."
   },
   "aBJKf000009e8coOAA": {
-    "history_hash": "b87d9a0f63400b53317e5111a4fc095c",
-    "summary": "27/08: Projeto em retomada com o CIO para definir conectores; foco atual na validação técnica junto à GE para prosseguir."
+    "history_hash": "9fb8ac7c752148d3c99c34fd9888deed",
+    "summary": "07/12: O projeto SAP RISE foi realinhado para 2027, aguardando o reengajamento do CIO com a Somos Nuvem para prosseguir."
   },
   "aBJ4M000000LBYJWA4": {
     "history_hash": "d4cbef0a81737f22d7b014f28e171880",
@@ -1176,8 +1176,8 @@
     "summary": "17/03 - Workload finalizado e encerrado."
   },
   "aBJKf000006MVIDOA4": {
-    "history_hash": "c8d3f15693a53932ed26acf29516d819",
-    "summary": "20/10: Projeto pausado aguardando envio do resultado do script DMA; cliente segue sem responder aos contatos realizados."
+    "history_hash": "b9a0be6fcc86fc40cab93cab93946b49",
+    "summary": "07/12: Migração adiada para 2027; aguardamos retorno do cliente sobre os resultados do script DMA para prosseguir com o processo."
   },
   "aBJKf000009olltOAA": {
     "history_hash": "6f1ffb067bd5cffab5fe9a86a90087df",
@@ -1768,15 +1768,15 @@
     "summary": "04/12: Concessão PSF de $399.360 para o projeto MadeinWeb está aprovada, aguardando aprovação de FR para iniciar a implementação."
   },
   "aBJKf000004ZJDMOA4": {
-    "history_hash": "087820b265f9052917c6c666b60e6eae",
-    "summary": "[2026-06-22] [2026-12-07] [vmmoyses] Realigned Neo4J/Spanner migration timeline to Q1 2027; aligning next technical milestone with d.almeida and Qinetwork."
+    "history_hash": "965bd5d4905ad67ed41bb804f1d93b04",
+    "summary": "07/12: Migração Neo4J/Spanner realinhada para o 1T/2027, com o próximo marco técnico em fase de alinhamento com d.almeida e Qinetwork."
   },
   "aBJKf000004ZSmmOAG": {
-    "history_hash": "8f5f6df861160303a3e8f1c02da19761",
-    "summary": "07/12: Prazos de SecOps/SCC realinhados para 02/04/2027; aguardando confirmação de alinhamento da oportunidade SEK com o stakeholder responsável."
+    "history_hash": "b663b13e1dcda2a81b37a5f4078608b7",
+    "summary": "07/12: Cronogramas SecOps/SCC realinhados para 02/04/2027; pendente confirmação de alinhamento da oportunidade SEK com vhrodriguesv."
   },
   "aBJKf000004ZVegOAG": {
-    "history_hash": "fe13e98faaafdc00156925f5562786b3",
-    "summary": "21/10: Projeto avançou para estágio de negociação com SantoDigital, visando início da migração em 14/12 e go-live em 23/12."
+    "history_hash": "2a845533accf23a311741f179526d5c5",
+    "summary": "07/12: Projeto em fase de negociação com SantoDigital, visando início da migração em 14/12 e go-live em 23/12."
   }
 }
