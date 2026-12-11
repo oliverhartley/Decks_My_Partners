@@ -52,8 +52,8 @@
     "summary": "13/08: Cliente em Recuperação Judicial; buscando viabilização via AWT, pendente aprovação das condições comerciais."
   },
   "aBJKf000009tbiWOAQ": {
-    "history_hash": "67ecf3129db240216d7402d66581285f",
-    "summary": "31/10: Contrato de billing assinado e implementação da GCP Foundation agendada para 03/11, seguida pela migração do ambiente de produção."
+    "history_hash": "e40f6da0153e849df5cfb02dbaed8fc3",
+    "summary": "08/12: Prioridade para dezembro/26; aguarda assinatura do contrato de billing para iniciar a GCP Foundation e definir data de produção."
   },
   "aBJKf000009tIQQOA2": {
     "history_hash": "962e620ef016a39cf9fdd41790227cb4",
@@ -476,8 +476,8 @@
     "summary": "08/10: Reunião de alinhamento comercial realizada; aguardamos retorno do cliente sobre a proposta e os próximos passos técnicos da implementação."
   },
   "aBJKf000009eQOIOA2": {
-    "history_hash": "dbb5f0f7f9c0240d1c6dc5fc61adf530",
-    "summary": "20/08: Reunião com o cliente agendada para 07/08 para alinhamento das próximas etapas do projeto."
+    "history_hash": "212e55f77fc4747a87d2ffa6977b0dc8",
+    "summary": "[2026-08-04] 10/12 [VF] - Sem atualizacao especifica da frente Climatempo - IA desde ago/26 (interacao 24/11 focou em lakehouse/buckets; fora dos Batidoes 30/11..."
   },
   "aBJKf0000082FvzOAE": {
     "history_hash": "92d149d032e06c4bb68fc85b4bd1e46a",
@@ -1212,8 +1212,8 @@
     "summary": "10/11: TCO em GCP será apresentado em 13/nov, com foco na comparação de custos entre Claude e Model Garden."
   },
   "aBJKf000004ZMhwOAG": {
-    "history_hash": "d038f7dea949513f2f463ef82a8c0d34",
-    "summary": "08/10: Proposta de migração SAP IaaS sob análise do cliente; aguardamos fechamento contratual em conjunto com FSR e parceiro para janeiro/2027."
+    "history_hash": "750ec304874a35c219df90b745615840",
+    "summary": "08/10: Proposta de migração SAP em análise pelo cliente; acompanhamos junto à FSR e parceiro para fechamento contratual visando início em jan/2027."
   },
   "aBJKf000009ofjwOAA": {
     "history_hash": "5a2719c7201b1935f7363cfd8fc4e179",
@@ -1780,7 +1780,15 @@
     "summary": "07/12: Projeto em fase de negociação com SantoDigital, visando início da migração em 14/12 e go-live em 23/12."
   },
   "aBJHq000000PNHjOAO": {
-    "history_hash": "396f1cf9a0770124089f1ccce54fd1db",
-    "summary": "09/12: Assessment de segurança alinhado, com conclusão prevista para 20/12 pela equipe Movti/Oguma."
+    "history_hash": "b9f451f4010e6bd5857b7f6069a560b0",
+    "summary": "09/12: Assessment de segurança alinhado com Movti e Oguma; conclusão prevista para 20/12."
+  },
+  "aBJKf000009kMPuOAM": {
+    "history_hash": "1c0a181b67000097f95213000998e797",
+    "summary": "30/11: Foco atual em buckets do lakehouse; pendente alinhar status e cronograma da modernização de banco de dados com Felipe Pilon."
+  },
+  "aBJKf000009onv4OAA": {
+    "history_hash": "435b9a46407589148969e5647f2e4080",
+    "summary": "[2026-04-14] 10/12 [VF] - Sem atualizacao especifica de Infra Modernization em e-mail/Chat ou Batidoes 30/11 e 07/12 (ultima atuacao tecnica na conta em 24/11 f..."
   }
 }
