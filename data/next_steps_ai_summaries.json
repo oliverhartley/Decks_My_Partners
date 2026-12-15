@@ -84,8 +84,8 @@
     "summary": "28/08: Revisão de escopo na proposta comercial para reapresentação ao cliente na 1ª semana de setembro."
   },
   "aBJKf000009eKGXOA2": {
-    "history_hash": "d6650933a7b663eadae817fe851d3e7d",
-    "summary": "15/10: Discovery técnico agendado para terça-feira visa integrar suíte Microsoft e acelerar a adoção de Gemini em Supply e Marketing."
+    "history_hash": "7629520da0f8e4f760f6e61ad1cd4e77",
+    "summary": "15/10: Discovery técnico agendado para terça-feira visa integrar suíte Microsoft e acelerar adoção nas áreas de Supply e Marketing."
   },
   "aBJ4M000000L8TpWAK": {
     "history_hash": "b5395da85f0a1843c93134a075a9259b",
@@ -324,8 +324,8 @@
     "summary": "04/03: Solução implementada pelo parceiro; aguardando entrada em produção prevista para final de março."
   },
   "aBJKf000009kIu0OAE": {
-    "history_hash": "3e7cbf21a1aaa9f32cd131f353ab6999",
-    "summary": "13/09: Avaliar junto ao parceiro e time da conta a necessidade de suporte adicional."
+    "history_hash": "56b72924fa915ed4309ee5f398a124ea",
+    "summary": "12/12/26: Prazos irrealistas; necessidade de alinhar com Felipe Pilon e Daniel de Andrade para redefinir datas ou encerrar o workload."
   },
   "aBJKf000004ZRdAOAW": {
     "history_hash": "4023a7d2b8388ea4ff2d53a89cd4795d",
@@ -476,8 +476,8 @@
     "summary": "08/10: Reunião de alinhamento comercial realizada; aguardamos retorno do cliente sobre a proposta e os próximos passos técnicos da implementação."
   },
   "aBJKf000009eQOIOA2": {
-    "history_hash": "212e55f77fc4747a87d2ffa6977b0dc8",
-    "summary": "[2026-08-04] 10/12 [VF] - Sem atualizacao especifica da frente Climatempo - IA desde ago/26 (interacao 24/11 focou em lakehouse/buckets; fora dos Batidoes 30/11..."
+    "history_hash": "9435ce31e2873261929dd09984968fc2",
+    "summary": "10/12: Projeto Climatempo IA sem atualizações desde agosto; necessária validação de retomada e atualização de prazo com Felipe Pilon."
   },
   "aBJKf0000082FvzOAE": {
     "history_hash": "92d149d032e06c4bb68fc85b4bd1e46a",
@@ -1204,8 +1204,8 @@
     "summary": "04/11: Foco inicial em modelos Anthropic devido ao compromisso do cliente com OCI; alinhamento estratégico após o primeiro projeto vencedor."
   },
   "aBJKf000004ZKiVOAW": {
-    "history_hash": "1b94a1e45775748ad1fed2e21a0f47af",
-    "summary": "[2026-10-08] The client is reviewing it."
+    "history_hash": "d4fdad19a97e5660d7de4ea75569b499",
+    "summary": "08/10: O projeto aguarda a revisão do cliente para avançar com o fechamento do contrato."
   },
   "aBJKf000004ZR8gOAG": {
     "history_hash": "427c7799d6852d7155117c93d7378c7b",
@@ -1784,11 +1784,19 @@
     "summary": "09/12: Assessment de segurança alinhado com Movti e Oguma; conclusão prevista para 20/12."
   },
   "aBJKf000009kMPuOAM": {
-    "history_hash": "1c0a181b67000097f95213000998e797",
-    "summary": "30/11: Foco atual em buckets do lakehouse; pendente alinhar status e cronograma da modernização de banco de dados com Felipe Pilon."
+    "history_hash": "fe3ffa1bbf10b6f0eae32f22c5c2faf8",
+    "summary": "10/12: Foco em buckets do lakehouse; status da modernização de BD pendente de alinhamento com Felipe Pilon para definição de prazos."
   },
   "aBJKf000009onv4OAA": {
-    "history_hash": "435b9a46407589148969e5647f2e4080",
-    "summary": "[2026-04-14] 10/12 [VF] - Sem atualizacao especifica de Infra Modernization em e-mail/Chat ou Batidoes 30/11 e 07/12 (ultima atuacao tecnica na conta em 24/11 f..."
+    "history_hash": "d7e28dfbdb5b8be90f51c62fdd337336",
+    "summary": "10/12: Sem atualizações recentes em Infra Modernization; prioridade é alinhar o cronograma técnico com Felipe Pilon para retomar as atividades."
+  },
+  "aBJHq0000004QI9OAM": {
+    "history_hash": "9368c46040b23781bca555d0751101f6",
+    "summary": "14/12 - Aguardando aprovação da DAF para iniciar a POC, sendo este o atual impeditivo para o avanço do projeto."
+  },
+  "aBJHq000000PNkqOAG": {
+    "history_hash": "d94d0bec8f2c000906d6726f63940720",
+    "summary": "14/12: Expansão incremental de USD 4.377 via TD SYNNEX em fase de renovação Gemini Enterprise Plus, com fechamento previsto para 28/dez."
   }
 }
