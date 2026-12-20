@@ -128,8 +128,8 @@
     "summary": "14/07/2025: Retail Search operante e carga no BigQuery iniciada pela Avenue; dúvidas de importação GA4 endereçadas, aguardando retomada do desenvolvimento."
   },
   "aBJKf000009tcKpOAI": {
-    "history_hash": "f17c3b6455769b05603d4c382fa4cc5f",
-    "summary": "[2026-11-13] 13/11 - Cliente deu OK na SoW. Pendente aprovação do PSF para iniciar os serviços."
+    "history_hash": "a716d33da76ce103fa58295209b1926e",
+    "summary": "17/12: Fase 3 do Sistema de Câmeras está ativa, com definição técnica em curso sobre a infraestrutura GCP para migração."
   },
   "aBJKf000006ACUTOA4": {
     "history_hash": "3f53f1c6dd5df3370b3be59b0492e319",
@@ -1800,7 +1800,7 @@
     "summary": "14/12: Expansão incremental de USD 4.377 via TD SYNNEX em fase de renovação Gemini Enterprise Plus, com fechamento previsto para 28/dez."
   },
   "aBJKf000009kLXYOA2": {
-    "history_hash": "67c56ce508ebe27e6cde00ac741e1160",
-    "summary": "13/08: Demanda qualificada devido a custos; sessão técnica sobre Gemini agendada para 17/12 com time Vela LATAM para definição."
+    "history_hash": "0ab61910bdecb5ce8323b2c683764f92",
+    "summary": "17/12: Demanda qualificada por custo; sessão técnica do Gemini realizada hoje para definição de arquitetura entre Workspace e Enterprise."
   }
 }
