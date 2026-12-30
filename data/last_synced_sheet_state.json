@@ -15427,5 +15427,21 @@
     "partner_prod_date": "",
     "deep_dive": false,
     "ex_deep_dive": false
+  },
+  "[GCX] AutoGlass - #CXAgentStudio - Abertura de Sinistro": {
+    "blocker": "",
+    "status_tecnico": "",
+    "partner_tech_email": "mnatalia@madeinweb.com.br",
+    "technical_win": false,
+    "proposal_sent": false,
+    "partner_tech_contact": "mnatalia@madeinweb.com.br",
+    "client_tech_contact": "Ciro Romanel (ciro.romanel@autoglass.com.br)",
+    "nao_existe": false,
+    "dat_hygine_needed": false,
+    "partner_impl_date": "",
+    "partner_prod_date": "",
+    "deep_dive": false,
+    "ex_deep_dive": false,
+    "next_steps": ""
   }
 }
